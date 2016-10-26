@@ -1,0 +1,3 @@
+Welcome to the lennyface wiki...
+
+:no_good_man: i dont want to wikies... ### AARRRRRRRRRRGH!!!!!!
